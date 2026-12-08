@@ -248,9 +248,25 @@ If this repository contributes to published work, please cite the accompanying m
   howpublished = {GitHub repository},
   url          = {https://github.com/AlirezaAlipour-ghb/QDT_SPDC}
 }
-```
+@inproceedings{alipour2025digitaltwin,
+  author    = {Alipour, Alireza and Habif, Jonathan},
+  title     = {A Digital Twin for Multimode Quantum Entanglement
+               Transmission in Noisy and Lossy Optical Channels},
+  booktitle = {2025 IEEE International Conference on Quantum
+               Computing and Engineering (QCE)},
+  volume    = {1},
+  pages     = {1455--1465},
+  year      = {2025},
+  doi       = {10.1109/QCE65121.2025.00163}
+}
 
-The complete manuscript and Supplemental Material bibliographies are included under `references/`.
+@unpublished{alipour2026benchmarks,
+  author = {Alipour, Alireza and Habif, Jonathan L.},
+  title  = {Exact Gaussian and Fock-Projection Benchmarks for a Multimode SPDC Digital Twin},
+  year   = {2026},
+  note   = {Under Review (Physical Review A)}
+}
+```
 
 ## License
 
